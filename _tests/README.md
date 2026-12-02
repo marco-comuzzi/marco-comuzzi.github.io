@@ -21,3 +21,5 @@ The Python check (`check_redesign.py`, Dec 2026 dark redesign) compares original
 ## December 2026 dark redesign
 
 `check_redesign.py` replaces the November `check_preservation.py` (which was tied to the pre-refresh baseline, the mountain photo and the TBA news placeholders). It verifies against `master` that all page wording, front matter and links are preserved, except the changes Marco requested on 2 Dec 2026: the APPI Network steering-committee sentence, the UNIST faculty-profile link, two news items replacing the TBA placeholders, removal of the old photos, three verified publication additions (2026 BPM-D CEUR demo, 2025 PMAI CEUR workshop paper, 2024 Edward Elgar handbook chapter) and three DOI links added to existing entries. `approved-publications.json` is kept as the record of the November corrections.
+
+The 2 Dec follow-up adds two verified editor roles under **Edited volumes** (2026 Springer festschrift for Barbara Pernici; CoopIS 2024 proceedings, LNCS 15506, published 2025). The IJCIS preface was not added. Typo fixes (home, teaching, CV) and talk line-break formatting are included in `check_redesign.py`.

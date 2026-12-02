@@ -12,7 +12,7 @@ I am currently Associate Professor and Director of the Blockchain Research Cente
 
 I am also the Chair of the Steering Committee of the [Asia-Pacific Process Intelligence (APPI) Network](https://appinetwork.org).
 
-My research is in the broad area of information systems design and data science, with a specific focus on process mining and blockchcain technology.
+My research is in the broad area of information systems design and data science, with a specific focus on process mining and blockchain technology.
 
 <nav class="profile-shortcuts" aria-label="Academic resources">
   <a href="/publications/">Publications</a>

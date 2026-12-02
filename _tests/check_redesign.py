@@ -4,7 +4,8 @@ Run from the repository root: python3 _tests/check_redesign.py [baseline-ref]
 (default baseline: master, i.e. the live site before the redesign).
 
 Every original content line, page front matter and link must survive, except
-for the explicitly listed changes requested by Marco on 2 Dec 2026.
+for the explicitly listed changes requested by Marco on 2 Dec 2026
+(including the follow-up typo fixes, talk line breaks, and two editor roles).
 """
 from collections import Counter
 from pathlib import Path
@@ -47,9 +48,43 @@ HOME_ADDITIONS = [
 ]
 HOME_REMOVALS = ["* TBA", "* TBA"]  # placeholders replaced by the two news items
 
+# Typo fixes approved 2 Dec 2026 (exact substring replacements applied to the baseline).
+TYPO_FIXES = {
+    "_pages/about.md": [
+        ("blockchcain", "blockchain"),
+    ],
+    "_pages/teaching.md": [
+        ("logistic regeression", "logistic regression"),
+        ("conformanc checking", "conformance checking"),
+        ("predcitive process", "predictive process"),
+        ("## Predctive Process Monitoring", "## Predictive Process Monitoring"),
+        ("and anomlay detection", "and anomaly detection"),
+    ],
+    "_pages/cv.md": [
+        ("University of Lichtenstein, Vaduz, Lichtenstein",
+         "University of Liechtenstein, Vaduz, Liechtenstein"),
+        ("Science and Technology(UNIST)", "Science and Technology (UNIST)"),
+    ],
+}
+
+EDITED_VOLUMES = [
+    "Edited volumes",
+    "C. Cappiello, **M. Comuzzi**, M. Mecella, P. Plebani, and M. Vitali (Eds.) (2026) Retrospective and Prospective Views on Information Systems Engineering: Contributions in Honor of Barbara Pernici on the Occasion of Her Retirement. Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-032-19578-4)",
+    "**M. Comuzzi**, D. Grigori, M. Sellami, and Z. Zhou (Eds.) (2025) Cooperative Information Systems: 30th International Conference, CoopIS 2024, Porto, Portugal, November 19–21, 2024, Proceedings. Lecture Notes in Computer Science, vol. 15506, Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-031-81375-7)",
+]
+
 for path in ["_pages/about.md", "_pages/publications.md", "_pages/teaching.md", "_pages/cv.md", "_pages/talks.md"]:
     old, new = original(path), Path(path).read_text()
     assert old.split("---", 2)[1] == new.split("---", 2)[1], f"Front matter changed: {path}"
+    for before, after in TYPO_FIXES.get(path, []):
+        assert before in old, f"Baseline typo not found in {path}: {before}"
+        assert after in new, f"Typo fix missing in {path}: {after}"
+        assert before not in new, f"Typo still present in {path}: {before}"
+        old = old.replace(before, after)
+    # Talk entries: <br> tags only, to keep title/date/venue on separate lines.
+    if path == "_pages/talks.md":
+        old = old.replace("<br>", "")
+        new = new.replace("<br>", "")
     old_lines, new_lines = content_lines(old), content_lines(new)
     if path == "_pages/about.md":
         for line in HOME_REMOVALS:
@@ -71,6 +106,11 @@ for path in ["_pages/about.md", "_pages/publications.md", "_pages/teaching.md", 
             section = re.findall(r"^### (\d{4})$", new[: new.index(title)], re.M)[-1]
             assert section == year, f"{title} placed under {section}, expected {year}"
             new_lines[added] -= 1
+        assert "## Edited volumes" in Path(path).read_text()
+        assert 'href="#edited-volumes"' in Path(path).read_text()
+        for line in EDITED_VOLUMES:
+            assert new_lines[line] == 1, f"Missing edited-volume line: {line}"
+            new_lines[line] -= 1
     old_lines, new_lines = +old_lines, +new_lines
     assert old_lines == new_lines, f"Unexpected wording change in {path}: lost={old_lines - new_lines} added={new_lines - old_lines}"
     assert not links(old) - links(new) - Counter({("/images/mountain.jpeg", ""): 1}), f"Links lost in {path}"

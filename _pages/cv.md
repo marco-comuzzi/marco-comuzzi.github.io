@@ -17,7 +17,7 @@ Download complete CV [here](/files/MarcoComuzzi-CV.pdf).
 ## Work experience
 
 * Associate Professor, September 2017 – onwards
-  - Department of Industrial Engineering *, Ulsan National Institute of Science and Technology(UNIST), Republic of Korea.
+  - Department of Industrial Engineering *, Ulsan National Institute of Science and Technology (UNIST), Republic of Korea.
 
 * Assistant Professor, February 2016 – August 2017
   - Department of Industrial Engineering, Ulsan National Institute of Science and Technology (UNIST), Republic of Korea.
@@ -48,7 +48,7 @@ Download complete CV [here](/files/MarcoComuzzi-CV.pdf).
 
 * Applied Software Engineering Group, University of Seville, Seville, Spain, January 2018 – February 2018
 
-* Information Systems Institute, University of Lichtenstein, Vaduz, Lichtenstein, February 2017 
+* Information Systems Institute, University of Liechtenstein, Vaduz, Liechtenstein, February 2017
 
 * School of Business Administration, UNIST, Ulsan, Republic of Korea, July 2012.
 

@@ -14,6 +14,7 @@ author_profile: true
   <a href="#2022">2022</a>
   <a href="#2021">2021</a>
   <a href="#older-articles">Older articles</a>
+  <a href="#edited-volumes">Edited volumes</a>
 </nav>
 
 <div class="publication-search" hidden>
@@ -29,6 +30,12 @@ author_profile: true
 Get it on [Amazon](https://www.amazon.com/Blockchain-Business-Principles-into-Practice/dp/103234248X),
 [Routledge](https://www.routledge.com/Blockchain-for-Business-IT-Principles-into-Practice/Comuzzi-Grefen-Meroni/p/book/9781032342467),
 [Kyobo](https://product.kyobobook.co.kr/detail/S000202994983)
+
+## Edited volumes
+
+C. Cappiello, **M. Comuzzi**, M. Mecella, P. Plebani, and M. Vitali (Eds.) (2026) Retrospective and Prospective Views on Information Systems Engineering: Contributions in Honor of Barbara Pernici on the Occasion of Her Retirement. Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-032-19578-4)
+
+**M. Comuzzi**, D. Grigori, M. Sellami, and Z. Zhou (Eds.) (2025) Cooperative Information Systems: 30th International Conference, CoopIS 2024, Porto, Portugal, November 19–21, 2024, Proceedings. Lecture Notes in Computer Science, vol. 15506, Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-031-81375-7)
 
 ## Recent articles (from 2021)
 
