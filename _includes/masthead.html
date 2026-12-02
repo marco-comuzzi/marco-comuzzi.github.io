@@ -6,7 +6,7 @@
       <nav id="site-nav" class="greedy-nav">
         <button type="button" aria-label="Toggle navigation" aria-controls="navigation-overflow" aria-expanded="false"><span class="navicon" aria-hidden="true"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/" class="site-brand"><span class="site-brand__mark" aria-hidden="true">MC</span><span class="site-brand__name">{{ site.title }}</span></a></li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}

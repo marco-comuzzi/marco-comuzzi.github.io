@@ -21,6 +21,7 @@ const shortcuts = homeDoc.querySelector('main .page__content .profile-shortcuts'
 assert.ok(shortcuts && !shortcuts.closest('#site-nav'));
 const expectedLinks = [
   ['Publications', '/publications/'], ['Research Lab', 'https://iel.unist.ac.kr'],
+  ['UNIST faculty profile', 'https://ie.unist.ac.kr/ie/people/people.do'],
   ['Talks', '/talks/'], ['Teaching', '/teaching/'], ['CV', '/cv/']
 ];
 assert.deepEqual([...shortcuts.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')]), expectedLinks);
@@ -50,7 +51,7 @@ function checkShortcutRules(rules) {
 }
 checkShortcutRules(styles.sheet.cssRules);
 assert.equal(home.window.getComputedStyle(shortcuts.querySelector('a')).whiteSpace, 'normal');
-console.log('PASS homepage: all five visible in-content destinations, independent of collapsed header; flex wrapping/no hiding rules across refresh breakpoints (static/DOM only)');
+console.log('PASS homepage: all six visible in-content destinations, independent of collapsed header; flex wrapping/no hiding rules across refresh breakpoints (static/DOM only)');
 home.window.close();
 
 (async () => {
@@ -61,7 +62,7 @@ home.window.close();
   const before = doc.querySelector('.archive').textContent;
   dom.window.eval(fs.readFileSync('assets/js/academic-refresh.js', 'utf8'));
   const entries = [...doc.querySelectorAll('.publication-entry')];
-  assert.equal(entries.length, 111, 'All original citation paragraphs retained and indexed');
+  assert.equal(entries.length, 114, 'All 111 original citation paragraphs plus 3 verified Dec 2026 additions retained and indexed');
   assert.equal(doc.querySelector('.publication-search').hidden, false);
   const approved = JSON.parse(fs.readFileSync('_tests/approved-publications.json', 'utf8'));
   approved.changes.forEach(change => {

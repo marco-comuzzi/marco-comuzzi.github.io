@@ -1,0 +1,22 @@
+{% include base_path %}
+<section class="home-hero" aria-label="Introduction" style="--hero-image: url('{{ base_path }}/images/unist-campus-aerial.jpg');">
+  <div class="home-hero__inner">
+    <div class="home-hero__text">
+      <p class="home-hero__kicker">Associate Professor &middot; Department of Industrial Engineering &middot; UNIST</p>
+      <p class="home-hero__name">{{ site.author.name }}</p>
+      <p class="home-hero__lede">{{ site.author.bio }}</p>
+      <ul class="home-hero__roles">
+        <li>Director, UNIST Blockchain Research Center</li>
+        <li>Chair of the Steering Committee, <a href="https://appinetwork.org">APPI Network</a></li>
+      </ul>
+      <div class="home-hero__actions">
+        <a class="hero-btn hero-btn--primary" href="{{ base_path }}/publications/">Publications</a>
+        <a class="hero-btn" href="{{ site.author.unist_profile }}">UNIST faculty profile</a>
+        <a class="hero-btn" href="{{ base_path }}/cv/">CV</a>
+      </div>
+    </div>
+    <figure class="home-hero__portrait">
+      <img src="{{ base_path }}/images/marco-portrait.jpg" width="542" height="724" alt="Portrait of Marco Comuzzi">
+    </figure>
+  </div>
+</section>
