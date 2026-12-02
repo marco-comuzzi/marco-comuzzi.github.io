@@ -14,6 +14,7 @@ author_profile: true
   <a href="#2022">2022</a>
   <a href="#2021">2021</a>
   <a href="#older-articles">Older articles</a>
+  <a href="#edited-volumes">Edited volumes</a>
 </nav>
 
 <div class="publication-search" hidden>
@@ -30,6 +31,12 @@ Get it on [Amazon](https://www.amazon.com/Blockchain-Business-Principles-into-Pr
 [Routledge](https://www.routledge.com/Blockchain-for-Business-IT-Principles-into-Practice/Comuzzi-Grefen-Meroni/p/book/9781032342467),
 [Kyobo](https://product.kyobobook.co.kr/detail/S000202994983)
 
+## Edited volumes
+
+C. Cappiello, **M. Comuzzi**, M. Mecella, P. Plebani, and M. Vitali (Eds.) (2026) Retrospective and Prospective Views on Information Systems Engineering: Contributions in Honor of Barbara Pernici on the Occasion of Her Retirement. Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-032-19578-4)
+
+**M. Comuzzi**, D. Grigori, M. Sellami, and Z. Zhou (Eds.) (2025) Cooperative Information Systems: 30th International Conference, CoopIS 2024, Porto, Portugal, November 19–21, 2024, Proceedings. Lecture Notes in Computer Science, vol. 15506, Springer Nature Switzerland. [DOI](https://doi.org/10.1007/978-3-031-81375-7)
+
 ## Recent articles (from 2021)
 
 ### 2026
@@ -42,11 +49,13 @@ S. Sadeghianasl, D. Fischer, M. Adams, R. Andrews, **M. Comuzzi**, R. Dijkman, J
 
 G. Park, **M. Comuzzi**, and W.M.P. van der Aalst (2026) "Analyzing Structural, Operational, and Performance Impact of Process-Aware Information System Updates" Information Systems, 143, Article 102794 (issue year 2027). [DOI](https://doi.org/10.1016/j.is.2026.102794)
 
-A. Alman, **M. Comuzzi**, C. Di Francescomarino, I. Donadello, F. M. Maggi, and J. Oukharijane (2026) "Definitely Maybe: Neuro-Symbolic Predictive Process Monitoring with Probabilistic Declarative Knowledge" ACM Transactions on Intelligent Systems and Technology, 17(5), n.100 pp. 1-23.
+A. Alman, **M. Comuzzi**, C. Di Francescomarino, I. Donadello, F. M. Maggi, and J. Oukharijane (2026) "Definitely Maybe: Neuro-Symbolic Predictive Process Monitoring with Probabilistic Declarative Knowledge" ACM Transactions on Intelligent Systems and Technology, 17(5), n.100 pp. 1-23. [DOI](https://doi.org/10.1145/3810944)
 
 E. Ramalli, C. A. Bono, C. Sancricca, C. Cappiello, **M. Comuzzi**, B. Pernici, and M. Vitali (2026) Entity ablation of knowledge graphs: impact on information quality and sustainability, Future Generation Computer Systems, 175, Article 108063. [DOI](https://doi.org/10.1016/j.future.2025.108063)
 
 **M. Comuzzi**, S. Ra, D. Narmanova, S. Cho, Y. Hong, and S. Jung (2026) Towards Agentic AI for Event Log Data Quality Assessment, Int. Conf. on Advanced Information Systems Engineering (CAiSE) 2026, pp. 405-422. [DOI](https://doi.org/10.1007/978-3-032-28117-3_23)
+
+T. Ibershimi, F. M. Maggi, and **M. Comuzzi** (2026) "I-DiDD: A Tool for the Incremental Discovery of Data-Aware Declare Models", BPM 2026 Demonstration & Resources Forum (BPM-D 2026), CEUR Workshop Proceedings, Vol. 4274, pp. 158-162. [pdf](https://ceur-ws.org/Vol-4274/paper-27.pdf)
 
 ### 2025
 
@@ -56,13 +65,15 @@ J. Ko, M. Wynn, **M. Comuzzi** and F. M. Maggi (2025) A Reinforcement Learning F
 
 Ko, J., **Comuzzi, M.**, & Maggi, F. M. (2025). Detecting and repairing anomaly patterns in business process event logs. Data & Knowledge Engineering, 160, Article 102488. [DOI](https://doi.org/10.1016/j.datak.2025.102488)
 
-**M. Comuzzi**, J. Ko, and F.M. Maggi (2025) "A Language to Model and Simulate Data Quality Issues in Process Mining" ACM Journal on Data and Information Quality, 17(2), Article 6.
+**M. Comuzzi**, J. Ko, and F.M. Maggi (2025) "A Language to Model and Simulate Data Quality Issues in Process Mining" ACM Journal on Data and Information Quality, 17(2), Article 6. [DOI](https://doi.org/10.1145/3743144)
 
-A. Hijriani and **M. Comuzzi** (2025) Identifying Negative Contingencies Within Process Mining Initiatives, Proc. 23rd Int. Conf. on Business Process Management (BPM), pp. 505-522. 
+A. Hijriani and **M. Comuzzi** (2025) Identifying Negative Contingencies Within Process Mining Initiatives, Proc. 23rd Int. Conf. on Business Process Management (BPM), pp. 505-522. [DOI](https://doi.org/10.1007/978-3-032-02867-9_30)
 
 Balaktsis, C., Mavroudopoulos, I., **Comuzzi, M.**, Gounaris, A., and Maggi, F.M. (2025) Discovering Comprehensive Branched Declarative Process Constraints, Proc. BPM Forum at BPM 2025, pp. 147-164. [DOI](https://doi.org/10.1007/978-3-032-02929-4_9)
 
 Mavroudopoulos, I., Balaktsis, C., Varvoutas, K., Kougka, G., Gounaris, A. and **Comuzzi, M.** (2025) Declarative process mining in big data scenarios using an application-agnostic framework. Process Science 2, 6. [pdf](https://doi.org/10.1007/s44311-025-00013-9)
+
+M. Montali, **M. Comuzzi**, I. Teinemaa, D. Amyot, and M. Dumas (2025) "Towards Conversational Actionability in AI-Augmented Business Process Management Systems", 4th Int. Workshop on Process Management in the AI Era (PMAI 2025), co-located with ECAI 2025, CEUR Workshop Proceedings, Vol. 4087. [pdf](https://ceur-ws.org/Vol-4087/paper8.pdf)
 
 ### 2024
 
@@ -79,6 +90,8 @@ I. Mavroudopoulos, K. Varvoutas, G. Kougka, A. Gounaris and **M. Comuzzi** (2024
 O. Yessenbayev, D.C.D. Nguyen, T. Jeong, K.J. Kang, H.R. Kim, J. Ko, J.-Y. Park, M.-S. Roh, **M. Comuzzi** (2024) "Combining blockchain and IoT for safe and transparent nuclear waste management: A prototype implementation." Journal of Industrial Information Integration, 39:100596. [DOI](https://doi.org/10.1016/j.jii.2024.100596)
 
 Hijriani, A. and **Comuzzi, M.** (2024). Towards a Maturity Model of Process Mining as an Analytic Capability. Proc. HICSS 57, pp. 6002-6011 [pdf](https://scholarspace.manoa.hawaii.edu/bitstreams/603f1d8b-a1ae-4213-8907-bc6319324351/download)
+
+**M. Comuzzi** (2024) "Process mining: from descriptive to predictive and prescriptive data-driven analysis of business processes", in Handbook on Business Process Management and Digital Transformation, Edward Elgar Publishing, pp. 170-197. [DOI](https://doi.org/10.4337/9781802206098.00016)
 
 ### 2023
 

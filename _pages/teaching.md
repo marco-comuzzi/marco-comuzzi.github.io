@@ -6,7 +6,7 @@ author_profile: true
 ---
 ## IE303 Data Mining
 
-This course introduces the basics of data mining (a.k.a. machine learning, statistical learning) including linear regression, classification (logistic regeression, KNN, LDA), tree-based models, support vector machines, deep learning (basics), clustering.
+This course introduces the basics of data mining (a.k.a. machine learning, statistical learning) including linear regression, classification (logistic regression, KNN, LDA), tree-based models, support vector machines, deep learning (basics), clustering.
 
 ## IE421 Blockchain Systems
 
@@ -15,11 +15,11 @@ Textbook: **Comuzzi, M.**, Grefen, P., and Meroni, G. (2023) Blockchain for Busi
 
 ## IE404 Data-Driven Process Management
 
-The first part of the course discusses business process modelling and management. The second part of the course focuses on process mining (process discovery, conformanc checking, predcitive process monitoring, anomaly detection).
+The first part of the course discusses business process modelling and management. The second part of the course focuses on process mining (process discovery, conformance checking, predictive process monitoring, anomaly detection).
 
-## Predctive Process Monitoring (Graduate Course)
+## Predictive Process Monitoring (Graduate Course)
 
-The first part of the course introduces advanced topics in predictive process monitoring and anomlay detection using process event log data. In the second part, students present papers on these topics appeared recently in top-notch publication venues.
+The first part of the course introduces advanced topics in predictive process monitoring and anomaly detection using process event log data. In the second part, students present papers on these topics appeared recently in top-notch publication venues.
 
 ## Teaching Experience
 

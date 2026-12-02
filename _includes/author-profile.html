@@ -22,6 +22,12 @@
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>
     <ul class="author__urls social-icons">
+      {% if author.unist_profile %}
+        <li><a href="{{ author.unist_profile }}"><i class="fas fa-fw fa-university" aria-hidden="true"></i> UNIST faculty profile</a></li>
+      {% endif %}
+      {% if author.lab %}
+        <li><a href="{{ author.lab }}"><i class="fas fa-fw fa-flask" aria-hidden="true"></i> Research Lab</a></li>
+      {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}

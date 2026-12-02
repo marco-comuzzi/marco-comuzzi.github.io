@@ -1,0 +1,14 @@
+{% include base_path %}
+{% case page.permalink %}
+  {% when "/publications/" %}{% assign banner_image = "unist-campus-lake.jpg" %}{% assign banner_kicker = "Research" %}{% assign banner_position = "center 60%" %}
+  {% when "/talks/" %}{% assign banner_image = "unist-campus-autumn.jpg" %}{% assign banner_kicker = "Speaking" %}{% assign banner_position = "center 45%" %}
+  {% when "/teaching/" %}{% assign banner_image = "unist-campus-aerial.jpg" %}{% assign banner_kicker = "Education" %}{% assign banner_position = "center 40%" %}
+  {% when "/cv/" %}{% assign banner_image = "unist-campus-lake.jpg" %}{% assign banner_kicker = "Curriculum vitae" %}{% assign banner_position = "center 30%" %}
+  {% else %}{% assign banner_image = "unist-campus-aerial.jpg" %}{% assign banner_kicker = site.title %}{% assign banner_position = "center" %}
+{% endcase %}
+<header class="page-banner" style="--banner-image: url('{{ base_path }}/images/{{ banner_image }}'); --banner-position: {{ banner_position }};">
+  <div class="page-banner__inner">
+    <p class="page-banner__kicker">{{ banner_kicker }}</p>
+    <h1 class="page-banner__title">{{ page.title }}</h1>
+  </div>
+</header>
